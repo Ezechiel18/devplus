@@ -113,9 +113,6 @@ python scripts/preparer_donnees.py <dossier des données> data/zones.geojson
 
 Le script rattache chaque carré à sa commune, retire les colonnes techniques de FME, passe en WGS84 et écrit `zones.geojson` et `zones.js`.
 
-### Ouvrir en local
-
-Un double-clic sur `index.html` suffit. Une connexion internet est nécessaire pour le fond de carte, la bibliothèque de carte et les polices.
 
 ---
 
